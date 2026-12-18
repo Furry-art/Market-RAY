@@ -1,0 +1,89 @@
+.main_block{
+    display: grid;
+    justify-content: center;
+    grid-template-columns: auto 1fr 40%;
+    margin: 60px 20px;
+    gap: 20px;
+}
+
+.button_catalog{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    width: 100%;                    
+    height: 50px;                   
+    padding: 0 24px;
+    background-color: #474d47;
+    color: #f1efec;
+    border: 1.5px solid #474d47;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+.info_catalog{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 24px;
+    width: 92%;
+}
+
+.button_box{
+    align-self: center;
+}
+
+.block{
+    width: 95%;
+    height: 100%;
+    
+}
+
+.p1{
+    width: 100%;
+    font-family: 'Onest', sans-serif;
+    font-size: 20px;
+    color: #474D46;
+    letter-spacing: 0.6px;
+    text-transform: none;
+}
+
+.p3{
+    width: 95%;
+    font-size: 15px;
+    font-family: 'Onest', sans-serif;
+    color: #6e706c;
+    letter-spacing: 0.6px;
+    text-transform: none;
+}
+
+.container{
+    align-content: end;
+    width: 60%;
+}
+
+.button_block{
+    display: flex;
+}
+
+.button{
+    font-size: 20px;
+    font-family: "Onest", sans-serif;
+    text-decoration: none;
+    color: #ACADA8;
+}
+
+.img1{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.img2{
+    height: 600px;
+    object-fit: cover;
+}
+
+.img3{
+    height: 300px;
+    object-fit: cover;
+}

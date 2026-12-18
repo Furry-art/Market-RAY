@@ -1,0 +1,136 @@
+.header{
+    margin: 0 0 40px;
+    display: grid;
+    width: 100%;
+    grid-template-columns: auto 1fr 45%;
+    color: #474D46;
+    font-family: "Unbounded", sans-serif;
+    gap: 20px;
+    justify-content: end;
+}
+.cart_header{
+    margin: 0 0 40px;
+    display: grid;
+    width: 100%;
+    color: #474D46;
+    font-family: "Unbounded", sans-serif;
+    gap: 20px;
+}
+
+.catalogheader{
+    margin: 0 0 60px 0;
+    display: flex;
+    justify-content: end;
+    width: 100%;
+    color: #474D46;
+    font-family: "Unbounded", sans-serif;
+    gap: 20px;
+}
+.catalogblockend{
+    width: 45%;
+}
+
+.addres{
+    margin: 20px 0 0 20px;
+    width: 180px;
+}
+
+.header_text{
+    width: 400px;
+    justify-self: center;
+    align-self: end;
+}
+
+.logo_box{
+    width: 50%;
+    // overflow: hidden;
+}
+
+.logo{
+    font-size: 180px;
+    transform: scaleX(1.45);
+    transform-origin: left center;
+    margin: 0 0 0 -0.1em;
+    width: 300px;
+}
+
+.block_cart_logo{
+    width: 50%;
+    overflow: hidden;
+}
+.cart_logo{
+    font-size: 100px;
+    transform: scaleX(1.45);
+    transform-origin: left center;
+    margin: 0 0 0 -0.1em;
+}
+
+.p1{
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0 15px 0 0;
+    font-size: 15px;
+    font-family: 'Onest', sans-serif;
+    letter-spacing: 0.6px;
+    text-transform: none;
+}
+
+.p2{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 0 10px 0 0;
+    font-size: 19px;
+    font-family: 'Onest', sans-serif;
+    text-decoration: none;
+    color: #474D46;
+    letter-spacing: 0.6px;
+    text-transform: none;
+}
+
+.p3{
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0 10px 0 0;
+    font-size: 15px;
+    font-family: 'Onest', sans-serif;
+    color: #ACADA8;
+    letter-spacing: 0.6px;
+    text-transform: none;
+}
+
+.p4{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 0 10px 0 0;
+    font-size: 19px;
+    font-family: 'Onest', sans-serif;
+    text-decoration: none;
+    color: #ACADA8;
+    letter-spacing: 0.6px;
+    text-transform: none;
+}
+
+.display_none{
+    display: none;
+}
+
+.button_block{
+    width: 100%;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    gap: 20px;
+    justify-content: start;
+}
+
+.cart_button_block{
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    gap: 20px;
+    justify-content: end;
+}

@@ -1,0 +1,56 @@
+.container_block{
+    display: grid;
+    grid-auto-flow: column;
+    // width: 80%;
+    margin: 60px 20px;
+}
+.container_info_block{
+    // width: 20%;
+    display: flex;
+    justify-content: center;
+}
+.logo_box{
+    width: 100%;
+    overflow: hidden;
+}
+
+.logo{
+    font-size: 180px;
+    transform: scaleX(1.45);
+    transform-origin: left center;
+    margin: 0 0 0 -0.1em;
+    color: #474D46;
+    font-family: "Unbounded", sans-serif;
+    margin-top: -0.25em;
+}
+.buttons{
+    display: grid;
+    height: 170px;
+}
+
+.container_info{
+    display: flex;
+    justify-self: end;
+}
+
+.p3{
+    margin: 0 0 0 50px;
+    font-size: 20px;
+    font-family: 'Onest', sans-serif;
+    color: #ACADA8;
+    letter-spacing: 0.6px;
+    text-transform: none;
+}
+.info_block{
+    display: grid;
+    height: 170px;
+}
+
+.p2{
+    font-size: 20px;
+    font-family: 'Onest', sans-serif;
+    text-decoration: none;
+    color: #474D46;
+    letter-spacing: 0.6px;
+    text-transform: none;
+}

@@ -1,0 +1,28 @@
+.cart_block{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    grid-template-rows: auto;
+    grid-auto-rows: 0;
+    overflow: hidden;
+    flex-wrap: wrap;
+    margin: 60px 20px;
+    gap: 15px;
+}
+.cart_block2{
+    display: flex;
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.logo_info{
+    font-size: 80px;
+    transform: scaleX(1.45);
+    transform-origin: left center;
+    margin: 0 0 0 -0.1em;
+    width: 1000px;
+    font-family: 'Onest', sans-serif;
+    text-decoration: none;
+    color: #474D46;
+    letter-spacing: 0.6px;
+    text-transform: none;
+}
